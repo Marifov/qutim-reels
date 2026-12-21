@@ -20,4 +20,4 @@ Token va IG_USERNAME kiritilishi bilan joylash boshlanadi. Tokenni chatga yoki k
 - To'xtatish: Actions → QUTIM reels → ··· → Disable workflow.
 
 ## O'zgartirish
-Matnlar `scripts.py` da. Videolarni qayta chiqarish: `fonts/` ni o'rnating, `pip install cairocffi numpy opencv-python-headless`, keyin `python3 render.py`. Izohlar `posts.json` da. Sinov: `python3 test_post.py`.
+Matnlar `scripts.py` da. Videolarni qayta chiqarish: `fonts/` ni o'rnating, `pip install cairocffi numpy scipy opencv-python-headless`, keyin `python3 render.py`. Izohlar `posts.json` da. Sinov: `python3 test_post.py`.
