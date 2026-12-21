@@ -1,0 +1,30 @@
+name: QUTIM reels
+on:
+  schedule:
+    # 12:03–23:48 Toshkent, har 15 daqiqada (UTC+5). Vaqti kelmagan bo'lsa hech narsa qilmaydi.
+    - cron: '3,18,33,48 7-18 * 12 *'
+  workflow_dispatch:
+    inputs:
+      check:
+        description: Faqat tekshirish (joylamaydi)
+        type: boolean
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: qutim-reels
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            post.py
+            posts.json
+          sparse-checkout-cone-mode: false
+      - run: python3 -u post.py ${{ inputs.check && '--check' || '' }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USERNAME: ${{ vars.IG_USERNAME }}
