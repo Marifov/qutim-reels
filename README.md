@@ -3,7 +3,7 @@
 GitHub Actions har 15 daqiqada uyg'onadi va vaqti kelgan reelsni (12:30, 18:30, 21:00, Toshkent) Instagramga joylaydi. Server, kompyuter yoki Claude ochiq turishi shart emas. 31-dekabrdan keyin hech narsa chiqmaydi.
 
 ## Bir martalik sozlash
-1. Bu papka **ochiq (public)** repoda turishi kerak: Instagram videoni ochiq havoladan oladi. `.github` papkasi ham yuklansin.
+1. Bu papka **ochiq (public)** repoda turishi kerak: Instagram videoni ochiq havoladan oladi. `github-actions/reels.yml` faylini `.github/workflows/` ichiga ko‘chiring.
 2. QUTIM Instagram akkaunti Business yoki Creator bo'lsin.
 3. developers.facebook.com/apps → ilova yarating → Instagram → "API setup with Instagram business login" → QUTIM akkauntini qo'shing → token yarating. Ruxsatlar: `instagram_business_basic`, `instagram_business_content_publish`.
 4. Repo → Settings → Secrets and variables → Actions:
