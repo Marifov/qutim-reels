@@ -7,43 +7,43 @@ P={
  ('draft','I',(['Yaxshimisan?','Seni sog‘indim','O‘sha kun uchun rahmat'],'Yozib, keyin o‘chirgan xabaring bormi?','Uni qutiga yoz.'),'Hammamizda yuborilmagan bitta xabar bor. Uni ismingni yozmasdan ham yuborsang bo‘ladi.'),
  ('steps','V',('QUTIM nima?',['Qutingni yaratasan','Havolani do‘stlarga yuborasan','Ular senga sirli xat yozadi','1-yanvarda hammasi ochiladi']),'QUTIM to‘rt qadamda. Saqlab qo‘y va do‘stingga yubor.')],
 '2026-12-22':[
- ('count','I',('10','kun qoldi','Eng eski do‘stingga bitta xat yoz.'),'Eng eski do‘sting kim? Uni izohda belgila, keyin unga xat yoz.'),
+ ('chat','I',([(0,'Esingdami, 1-sinfda bir partada o‘tirardik?'),(1,'Qalamimni olib qo‘yarding'),(0,'Hali ham qaytarmadim'),(1,'Bilaman'),(0,'10 yildan beri do‘stmiz-a')],'Eng eski do‘stingga xat yoz.'),'Eng eski do‘sting kim? Uni izohda belgila, keyin unga xat yoz.'),
  ('type','D',['Sinfda bir jim bola bor edi.','Yil bo‘yi deyarli gapirmadi.','Lekin eng uzun xatni…','…o‘sha yozdi.'],'Ba’zi odamlar gapirmaydi, yozadi. Sening sinfingda ham shunday odam bormi?'),
  ('poll','V',('Senga birinchi bo‘lib kim xat yozadi?',['Eng yaqin do‘stim','Sinfdoshim','Opam yoki akam','Kutilmagan odam']),'A, B, C yoki D? Izohda yoz. 1-yanvarda tekshiramiz.')],
 '2026-12-23':[
- ('count','V',('9','kun qoldi','Ustozingga rahmat ayt.'),'«Sen uddalaysan» degan ustozing bormi? Bugun unga ikki qator yoz.'),
+ ('draft','V',(['Ustoz, meni eslaysizmi?','«Sen uddalaysan» degandingiz','Uddaladim. Rahmat'],'Shu gapni kimga yozasan?','Ustozingga bugun yoz.'),'«Sen uddalaysan» degan ustozing bormi? Bugun unga ikki qator yoz.'),
  ('chat','D',([(0,'Qayerdasan?'),(1,'5 daqiqada boraman'),(0,'Hali uydamisan?'),(1,'Yo‘q, yo‘ldaman'),(0,'Orqangda televizor ovozi-ku')],'Shu do‘stingga xat yoz.'),'Har bir davrada shunaqa bitta do‘st bor. Belgila uni, o‘zi biladi.'),
  ('letter','I',('Sirli xat keldi','O‘sha kuni bitta xabaring kayfiyatimni o‘zgartirgandi.','ismsiz'),'Ba’zan bitta xabar butun kunni o‘zgartiradi. Sen kimning kunini yaxshilagansan?')],
 '2026-12-24':[
- ('count','D',('8','kun qoldi','Ota-onangga aytolmagan gapingni yoz.'),'Aytish qiyin bo‘lsa, yozish osonroq. Bugun ota-onangga bitta xat.'),
+ ('chat','D',([(0,'Oyi, uxladingizmi?'),(1,'Yo‘q, nima bo‘ldi?'),(0,'Hech narsa'),(1,'Ovqat yedingmi?'),(0,'Ha. Shunchaki…')],'Aytolmaganingni yozib qo‘y.'),'Aytish qiyin bo‘lsa, yozish osonroq. Bugun ota-onangga bitta xat.'),
  ('notif','V',('1-yanvar',['Senga sirli xat keldi','Yana bitta sirli xat','Kimdir ismini yozmadi','Yana 4 ta xat bor'],'Yangi yil kechasi telefoning shunday bo‘lsin.'),'Yangi yil kechasi telefoningda nima chiqishini xohlaysan?'),
  ('puzzle','I',('Meni yig‘ing!','Rasming bo‘laklarga bo‘linadi. Har bir do‘sting bittasini ochadi.'),'QUTIM PUZZLE: rasmingni do‘stlaring bo‘lakma-bo‘lak yig‘adi. Har bo‘lakda bitta tilak.')],
 '2026-12-25':[
- ('count','I',('7','kun qoldi','Sinf guruhiga havolangni tashla.'),'Bir hafta qoldi. Sinf guruhiga havola tashla va kim birinchi yozishini kut.'),
+ ('chat','I',([(0,'Sinf, bir gap bor'),(1,'Nima?'),(0,'Qutim ochdim, havolani tashlayman'),(1,'Kim yozganini bilmaymizmi?'),(0,'1-yanvargacha yo‘q')],'Havolangni sinf guruhiga tashla.'),'Bir hafta qoldi. Sinf guruhiga havola tashla va kim birinchi yozishini kut.'),
  ('type','V',['Onang har kuni so‘raydi:','«Yetib oldingmi?»','Bu savol emas.','Bu «Seni yaxshi ko‘raman» degani.'],'Mehr har doim ham uch so‘z bilan aytilmaydi. Onangga bugun javob yoz.'),
  ('poll','D',('Qaysi xatni kutyapsan?',['«Rahmat» degan','«Kechir» degan','«Yoqtiraman» degan','Kulgili xotira']),'A, B, C, D. Rostini yoz, hech kimga aytmaymiz.')],
 '2026-12-26':[
- ('count','V',('6','kun qoldi','Kimdan uzr so‘ramoqchi eding?'),'Yangi yilga xafagarchilikni olib o‘tmaylik. Bir og‘iz «kechir» yetadi.'),
+ ('chat','V',([(0,'Hali ham xafamisan?'),(1,'…'),(0,'O‘shanda noto‘g‘ri qildim'),(1,'Bilaman'),(0,'Kechir')],'Yangi yilga xafa bo‘lib kirmaylik.'),'Yangi yilga xafagarchilikni olib o‘tmaylik. Bir og‘iz «kechir» yetadi.'),
  ('draft','D',(['Kechir','O‘shanda seni tinglamadim','Gaplashsak bo‘ladimi?'],'Hali kech emas.','Birinchi bo‘lib sen yoz.'),'Kim birinchi yozsa, o‘sha yutqazmaydi. O‘sha yarashtiradi.'),
  ('letter','V',('Bu xat kimdan?','Hali ham choyingga ikki qoshiq shakar solasanmi?','topib ko‘r'),'Bitta savoldan kimligini topa olarmiding? Do‘stingga shunaqa ishorali xat yoz.')],
 '2026-12-27':[
- ('count','D',('5','kun qoldi','O‘zingga xat yoz. Yangi yilda o‘qiysan.'),'Shuncha yo‘lni bosib o‘tding. Bugun o‘zingga ikki qator iliq gap yoz.'),
+ ('draft','D',(['Hey, sen','Bu yil oson bo‘lmadi','Lekin uddalading'],'O‘zingga oxirgi marta qachon yozgansan?','Bugun o‘zingga yoz.'),'Shuncha yo‘lni bosib o‘tding. Bugun o‘zingga ikki qator iliq gap yoz.'),
  ('chat','I',([(0,'Ko‘ylagimni ko‘rdingmi?'),(1,'Yo‘q'),(0,'Hikoyangda egningda-ku'),(1,'Ha, o‘sha. Yaqin ekan'),(0,'Uyda gaplashamiz')],'Baribir birinchi xatni u yozadi.'),'Kuniga uch marta urishadi, bir kun ko‘rmasa sog‘inadi. Belgila uni.'),
  ('steps','D',('Nima yozishni bilmayapsanmi?',['«Senga aytmagan gapim bor…»','«Esingdami, o‘shanda…»','«Sen bo‘lmaganingda…»','Davomi o‘zi keladi']),'Xatni boshlash uchun uchta gap. Saqlab qo‘y, asqatadi.')],
 '2026-12-28':[
- ('count','I',('4','kun qoldi','Uzoqdagi odamingga xat qoldir.'),'Boshqa shaharda, boshqa davlatda. Xat masofani bilmaydi. Kimga yozasan?'),
+ ('chat','I',([(0,'Senda soat nechi?'),(1,'Ertalab 6'),(0,'Bizda kechki 9'),(1,'Baribir birinchi senga yozdim'),(0,'Sog‘indim')],'Uzoqdagi odamingga xat qoldir.'),'Boshqa shaharda, boshqa davlatda. Xat masofani bilmaydi. Kimga yozasan?'),
  ('type','D',['Bir paytlar har kuni ko‘rishardik.','Endi bitta kunni kelishishga…','…bir oy ketadi.','Lekin xat yozishga bir daqiqa yetadi.'],'Katta bo‘lish shu ekan. Ko‘rishguncha bitta xat yozib tur.'),
  ('puzzle','V',('Mening bir bo‘lagim sensan.','Do‘stlaring bo‘lakma-bo‘lak seni yig‘adi.'),'Oxirgi bo‘lakni kim ochadi? Rasmingni qo‘y va do‘stlaringni chaqir.')],
 '2026-12-29':[
- ('count','V',('3','kun qoldi','Uch kishiga uch jumla yoz.'),'Uch kun, uch kishi, uch jumla. Birinchisi kim?'),
+ ('draft','V',(['Sen bo‘lmaganingda bu yil…','…ancha zerikarli o‘tardi','Rahmat senga'],'Uch kun qoldi. Birinchi kimga yozasan?','Bugun yoz.'),'Uch kun, uch kishi, uch jumla. Birinchisi kim?'),
  ('notif','D',('1-yanvar',['Eski sinfdoshingdan xat','Ustozingdan ikki qator','Ismsiz: «Sendan faxrlanaman»','Yana 7 ta xat bor'],'Kimdan kelishini xohlarding?'),'Bitta odamni tanla: kimdan xat kelsa, eng ko‘p quvonasan?'),
  ('steps','I',('Butun sinfga bitta quti',['Sinf qutisini yarating','Havolani guruhga tashlang','Hamma bir-biriga yozsin','Yangi yilda birga oching']),'Sinf yoki jamoa qutisi: bitta havola, hamma uchun. Guruh sardorini belgilang.')],
 '2026-12-30':[
- ('count','D',('2','kun qoldi','Hali yozmagan bo‘lsang, bugun yoz.'),'«Ertaga yozaman» deganing uchun eslatma. Ikki kun qoldi.'),
+ ('chat','D',([(0,'Xatni yozdingmi?'),(1,'Ertaga yozaman'),(0,'Kecha ham shunday deding'),(1,'Bugun aniq'),(0,'Ikki kun qoldi')],'Ertaga emas, bugun yoz.'),'«Ertaga yozaman» deganing uchun eslatma. Ikki kun qoldi.'),
  ('chat','V',([(0,'Uxladingmi?'),(1,'Yo‘q'),(0,'Bir gap aytaymi?'),(1,'Ayt'),(0,'Mayli, 1-yanvarda bilasan')],'Eng qiyin kutish shu.'),'Shunaqa yozib, keyin jim bo‘lib qoladigan do‘stingni belgila.'),
  ('poll','I',('Yangi yil kirganda birinchi nima qilasan?',['Xatlarni o‘qiyman','Kim yozganini topaman','Do‘stimga qo‘ng‘iroq','Hammasini']),'Ertaga yarim tunda qutilar ochiladi. Rejang qanday? A, B, C yoki D?')],
 '2026-12-31':[
- ('count','V',('31','dekabr','Yarim tunda qutilar ochiladi.'),'Bugun yarim tunda qutilar ochiladi. Sening qutingda nechta xat bor?'),
+ ('chat','V',([(0,'Nechta xat keldi?'),(1,'Aytmayman'),(0,'Hech bo‘lmasa bittami?'),(1,'Yarim tunda bilaman'),(0,'Men ham kutyapman')],'Bugun yarim tunda qutilar ochiladi.'),'Bugun yarim tunda qutilar ochiladi. Sening qutingda nechta xat bor?'),
  ('type','D',['Shu yil kimdir seni kuldirdi.','Kimdir yoningda turdi.','Kimdir jimgina duo qildi.','Ularga bir og‘iz rahmat ayt.'],'Yil tugashidan oldin bir odamga rahmat ayt. Kimga aytasan?'),
  ('letter','D',('Bir necha soat qoldi','Bu yil sen bilan o‘tgan kunlar uchun rahmat.','ochishga tayyormisan?'),'Yarim tunda hammasi ochiladi. Yangi yiling iliq so‘zlar bilan boshlansin!')],
 }
