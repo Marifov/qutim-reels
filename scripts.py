@@ -52,5 +52,14 @@ POSTS=[dict(id=f'{d}_{s.replace(":","")}',date=d,time=s,tpl=x[0],pal=x[1],data=x
 # Ertalabki 4-reels. Oxiriga qo'shiladi: eski postlarning tartib raqami (musiqa, fon) o'zgarmasin
 M={
 '2026-12-22':('chat','D',([(0,'Turdingmi?'),(1,'Ha, turdim'),(0,'Dars boshlanib bo‘ldi'),(1,'Bugun yakshanba emasmi?'),(0,'Seshanba')],'Seni uyg‘otadigan do‘stingga xat yoz.'),'Har kimning shunaqa «budilnik» do‘sti bor. Belgila uni, keyin bitta xat yoz.'),
+'2026-12-23':('type','I',['Maktabga doim birga borgan…','…bitta odam bor edi.','Ko‘p gapirmasdi.','Lekin yo‘l qisqa tuyulardi.'],'Maktabga kim bilan borgansan? Uni belgila.'),
+'2026-12-24':('draft','V',(['Xayrli tong!','Bugun imtihoning bor-a','Senga ishonaman'],'Kimga shuni yozmoqchisan?','Bugun yubor.'),'Bir og‘iz «senga ishonaman» kimningdir kunini boshqacha boshlaydi. Kimga yozasan?'),
+'2026-12-25':('letter','V',('Ertalabki xat','Kecha kulganingni ko‘rib, menga ham yengil bo‘ldi.','yoningdagi odam'),'Kulgingni kimdir payqaydi. Sen kimning kulgisini yaxshi ko‘rasan?'),
+'2026-12-26':('poll','I',('Ertalab birinchi nima qilasan?',['Telefonni ochaman','Yana 5 daqiqa uxlayman','Choy ichaman','Kimgadir yozaman']),'A, B, C yoki D? Rostini yoz.'),
+'2026-12-27':('chat','V',([(0,'Bugun nima qilyapsan?'),(1,'Hech narsa'),(0,'Men ham'),(1,'Birga hech narsa qilamizmi?'),(0,'Chiqyapman')],'Eng yaxshi kunlar shunday boshlanadi.'),'Birga hech narsa qilmasdan ham zerikmaydigan do‘stingni belgila.'),
+'2026-12-28':('steps','I',('Ertalabki 1 daqiqa',['Bitta odamni esla','Undan bitta xotira top','Ikki qator yoz','Ismingni yozma']),'Bir daqiqada bitta xat. Saqlab qo‘y va bugun sinab ko‘r.'),
+'2026-12-29':('type','D',['Buving telefonda sekin yozadi.','Harflarni bittalab teradi.','Lekin har bayramda…','…birinchi bo‘lib u tabriklaydi.'],'Bu yil birinchi bo‘lib sen tabriklasang-chi?'),
+'2026-12-30':('letter','I',('Ertaga oxirgi kun','Bu yil qiyin bo‘ldi. Lekin sen bor eding.','rahmat senga'),'Qiyin kunlarda yoningda kim bor edi? Unga bugun yoz.'),
+'2026-12-31':('notif','I',('1-yanvar',['Senga birinchi tabrik keldi','Eski do‘stingdan xat','Kimdir seni sog‘inibdi','Yana 9 ta xat bor'],'Bugun kimga yozib ulgurasan?'),'Yilning oxirgi tongi. Yarim tungacha kimga yozib ulgurasan?'),
 }
 POSTS+=[dict(id=f'{d}_0830',date=d,time='08:30',tpl=x[0],pal=x[1],data=x[2],caption=x[3]+TAG) for d,x in M.items()]
