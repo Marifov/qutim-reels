@@ -1,4 +1,4 @@
-# sana -> 3 ta reels. (shablon, palitra, ma'lumot, izoh matni). Palitra: D qora, I ivory, V binafsha
+# sana -> 3 ta reels (ertalabki 4-si pastdagi M da). (shablon, palitra, ma'lumot, izoh matni). Palitra: D qora, I ivory, V binafsha
 SLOTS=['12:30','18:30','21:00']
 TAG='\n\nQutingni yarat: qutim.uz\nTelegram: @qutimuzbot\n\n#qutim #sirlixat #yangiyil #yangiyil2027 #dostlar'
 P={

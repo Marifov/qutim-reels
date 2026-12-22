@@ -1,6 +1,6 @@
-# QUTIM reels: 21–31-dekabr, kuniga 3 ta
+# QUTIM reels: 21-dekabr 3 ta, 22–31-dekabr kuniga 4 ta
 
-GitHub Actions har 15 daqiqada uyg'onadi va vaqti kelgan reelsni (12:30, 18:30, 21:00, Toshkent) Instagramga joylaydi. Server, kompyuter yoki Claude ochiq turishi shart emas. 31-dekabrdan keyin hech narsa chiqmaydi.
+GitHub Actions har 15 daqiqada uyg'onadi va vaqti kelgan reelsni (08:30, 12:30, 18:30, 21:00, Toshkent) Instagramga joylaydi. Server, kompyuter yoki Claude ochiq turishi shart emas. 31-dekabrdan keyin hech narsa chiqmaydi.
 
 ## Bir martalik sozlash
 1. Bu papka **ochiq (public)** repoda turishi kerak: Instagram videoni ochiq havoladan oladi. `github-actions/reels.yml` faylini `.github/workflows/` ichiga ko‘chiring.

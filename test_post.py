@@ -22,19 +22,19 @@ sv=HTTPServer(('127.0.0.1',0),H);threading.Thread(target=sv.serve_forever,daemon
 os.environ.update(IG_API=f'http://127.0.0.1:{sv.server_port}',IG_TOKEN='x',IG_USERNAME='@Qutim_test',IG_WAIT='0',GITHUB_REPOSITORY='a/b',GITHUB_SHA='c')
 import post; post.print=lambda *a,**k:0
 def day(d,fn=lambda n:0):
-    n=datetime(2026,12,d,12,3,tzinfo=post.TZ)
+    n=datetime(2026,12,d,8,3,tzinfo=post.TZ)
     while n.hour<23: 
         fn(n)
         try: post.main(n)
         except RuntimeError: pass
         n+=timedelta(minutes=15)
 for d in range(21,32):
-    S.update(bad_cdn=d==24,lost=d==26); a=len(media); day(d); assert len(media)-a==3,(d,len(media)-a)
-assert len({m['caption'] for m in media})==33
-post.main(datetime(2027,1,1,13,tzinfo=post.TZ)); assert len(media)==33
+    S.update(bad_cdn=d==24,lost=d==26); a=len(media); day(d); assert len(media)-a==(3 if d==21 else 4),(d,len(media)-a)
+assert len({m['caption'] for m in media})==43
+post.main(datetime(2027,1,1,13,tzinfo=post.TZ)); assert len(media)==43
 S['user']='shoxmarif'; media.clear()
 try: post.main(datetime(2026,12,25,22,tzinfo=post.TZ)); assert 0
 except SystemExit: pass
 assert not media
 S['user']='qutim_test'; sys.argv.append('--check'); post.main(datetime(2026,12,25,22,tzinfo=post.TZ)); assert not media
-print('OK: 11 kun x 3 = 33 post, takror yo‘q, begona akkauntga joylamaydi, zaxira manzil ishlaydi')
+print('OK: 3 + 10 kun x 4 = 43 post, takror yo‘q, begona akkauntga joylamaydi, zaxira manzil ishlaydi')

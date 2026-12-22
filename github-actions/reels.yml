@@ -1,8 +1,8 @@
 name: QUTIM reels
 on:
   schedule:
-    # 12:03–23:48 Toshkent, har 15 daqiqada (UTC+5). Vaqti kelmagan bo'lsa hech narsa qilmaydi.
-    - cron: '3,18,33,48 7-18 * 12 *'
+    # 08:03–23:48 Toshkent, har 15 daqiqada (UTC+5). Vaqti kelmagan bo'lsa hech narsa qilmaydi.
+    - cron: '3,18,33,48 3-18 * 12 *'
   workflow_dispatch:
     inputs:
       check:
