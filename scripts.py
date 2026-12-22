@@ -48,3 +48,9 @@ P={
  ('letter','D',('Bir necha soat qoldi','Bu yil sen bilan o‘tgan kunlar uchun rahmat.','ochishga tayyormisan?'),'Yarim tunda hammasi ochiladi. Yangi yiling iliq so‘zlar bilan boshlansin!')],
 }
 POSTS=[dict(id=f'{d}_{s.replace(":","")}',date=d,time=s,tpl=x[0],pal=x[1],data=x[2],caption=x[3]+TAG) for d,v in P.items() for s,x in zip(SLOTS,v)]
+
+# Ertalabki 4-reels. Oxiriga qo'shiladi: eski postlarning tartib raqami (musiqa, fon) o'zgarmasin
+M={
+'2026-12-22':('chat','D',([(0,'Turdingmi?'),(1,'Ha, turdim'),(0,'Dars boshlanib bo‘ldi'),(1,'Bugun yakshanba emasmi?'),(0,'Seshanba')],'Seni uyg‘otadigan do‘stingga xat yoz.'),'Har kimning shunaqa «budilnik» do‘sti bor. Belgila uni, keyin bitta xat yoz.'),
+}
+POSTS+=[dict(id=f'{d}_0830',date=d,time='08:30',tpl=x[0],pal=x[1],data=x[2],caption=x[3]+TAG) for d,x in M.items()]
